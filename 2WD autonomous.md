@@ -18,4 +18,8 @@
 
 ## Simulation
 
-[Open the Mokxi simulation](https://mokxi.com/p/qb73w0pm_Z4Y0Toe?utm_source=share&utm_medium=link&ref=Ujdsk4AwqPUB_gs8yy2Sl7P1mygxNOcDYhEBTeayqaj1zVyOBMqZqrs)
+[Mokxi simulation link](https://mokxi.com/p/qb73w0pm_Z4Y0Toe?utm_source=share&utm_medium=link&ref=Ujdsk4AwqPUB_gs8yy2Sl7P1mygxNOcDYhEBTeayqaj1zVyOBMqZqrs)
+
+## Sample Setup
+
+<img width="2190" height="1060" alt="image" src="https://github.com/user-attachments/assets/20b71918-8665-4e4a-b74b-e51a614b7c27" />
